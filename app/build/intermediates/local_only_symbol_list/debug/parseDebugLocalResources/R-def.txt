@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id NameTextView
+id StateTextView
+id listView
+layout activity_main
+layout item_user
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Practica19
+style Theme.Practica19
+xml backup_rules
+xml data_extraction_rules
