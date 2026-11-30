@@ -1,5 +1,5 @@
 package com.example.practica19;
-
+import android.content.Intent;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.os.Bundle;
@@ -22,8 +22,7 @@ public class MainActivity extends AppCompatActivity {
     Context context;
     LayoutInflater layoutInflater;
     List<User> users = new ArrayList<>();
-    UserListAdapter userListAdapter;
-
+    static UserListAdapter userListAdapter;
     // Переменные для панели пользователя
     FrameLayout UserPanel;
     TextView NameTextView, StateTextView, AgeTextView;
@@ -32,30 +31,31 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        new UserStaticInfo(); // Инициализируем статический список
         Init();
     }
 
+
+
     private void Init() {
-        // Инициализация панели
         UserPanel = findViewById(R.id.userPanel);
         NameTextView = findViewById(R.id.NameTextView);
         StateTextView = findViewById(R.id.StateTextView);
         AgeTextView = findViewById(R.id.AgeTextView);
 
-        // Инициализация списка
         listView = findViewById(R.id.listView);
         context = this;
         layoutInflater = LayoutInflater.from(context);
 
-        // Добавляем тестовые данные
-
-        users.add(new User("Иван", "Я усталь", 19, 0)); // 0 = Офлайн
-        users.add(new User("Петр", "Работаю", 25, 1)); // 1 = Онлайн
-        users.add(new User("Анна", "Сплю", 21, 2));    // 2 = Отошел
-        users.add(new User("Мария", "Учись", 22, 1));  // 1 = Онлайн
-
         userListAdapter = new UserListAdapter();
         listView.setAdapter(userListAdapter);
+    }
+
+    // Метод для обновления списка из другого Activity
+    public static void UpdateList() {
+        if (userListAdapter != null) {
+            userListAdapter.notifyDataSetChanged();
+        }
     }
 
     // Метод для кнопки "Назад"
@@ -83,12 +83,12 @@ public class MainActivity extends AppCompatActivity {
 
         @Override
         public int getCount() {
-            return users.size();
+            return UserStaticInfo.users.size();
         }
 
         @Override
         public User getItem(int position) {
-            return users.get(position);
+            return UserStaticInfo.users.get(position);
         }
 
         @Override
@@ -125,8 +125,13 @@ public class MainActivity extends AppCompatActivity {
             currentView.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View view) {
-                    InitPanel(getItem(position));
+                    InitPanel(getItem(position)); // Это для панели в MainActivity
                     UserVisibility(true);
+
+                    // ПЕРЕХОД НА UserActivity
+                    Intent intent = new Intent(MainActivity.this, UserActivity.class);
+                    intent.putExtra("user_position", position); // Передаем позицию
+                    startActivity(intent);
                 }
             });
 
