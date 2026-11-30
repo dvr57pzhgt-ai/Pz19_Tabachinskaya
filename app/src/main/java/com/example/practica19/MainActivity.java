@@ -1,6 +1,5 @@
 package com.example.practica19;
 
-package com.example.kozlovskiy; // Убедись, что пакет твой
 
 import android.content.Context;
 import android.os.Bundle;
