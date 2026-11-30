@@ -1,6 +1,6 @@
 package com.example.practica19;
 
-
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -48,9 +48,11 @@ public class MainActivity extends AppCompatActivity {
         layoutInflater = LayoutInflater.from(context);
 
         // Добавляем тестовые данные
-        users.add(new User("Иван", "Я усталь", 19));
-        users.add(new User("Петр", "Работаю", 25));
-        users.add(new User("Анна", "Сплю", 21));
+
+        users.add(new User("Иван", "Я усталь", 19, 0)); // 0 = Офлайн
+        users.add(new User("Петр", "Работаю", 25, 1)); // 1 = Онлайн
+        users.add(new User("Анна", "Сплю", 21, 2));    // 2 = Отошел
+        users.add(new User("Мария", "Учись", 22, 1));  // 1 = Онлайн
 
         userListAdapter = new UserListAdapter();
         listView.setAdapter(userListAdapter);
@@ -94,19 +96,32 @@ public class MainActivity extends AppCompatActivity {
             return position;
         }
 
+        @SuppressLint("ViewHolder")
         @Override
         public View getView(final int position, View currentView, ViewGroup parent) {
             User currentUser = getItem(position);
-
             currentView = layoutInflater.inflate(R.layout.item_user, parent, false);
 
             TextView nameView = currentView.findViewById(R.id.NameTextView);
             TextView stateView = currentView.findViewById(R.id.StateTextView);
+            FrameLayout stateRound = currentView.findViewById(R.id.StateRound);
 
             nameView.setText(currentUser.getName());
             stateView.setText(currentUser.getState());
 
-            // Обработка клика по пользователю
+            // Устанавливаем фон кружочка в зависимости от статуса
+            switch (currentUser.getStateSignal()) {
+                case 0:
+                    stateRound.setBackgroundResource(R.drawable.back_offline);
+                    break;
+                case 1:
+                    stateRound.setBackgroundResource(R.drawable.back_online);
+                    break;
+                case 2:
+                    stateRound.setBackgroundResource(R.drawable.back_departed);
+                    break;
+            }
+
             currentView.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View view) {
@@ -118,4 +133,5 @@ public class MainActivity extends AppCompatActivity {
             return currentView;
         }
     }
+
 }

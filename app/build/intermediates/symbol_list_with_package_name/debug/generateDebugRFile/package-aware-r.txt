@@ -1,11 +1,14 @@
 com.example.practica19
 color black
 color white
+drawable ic_baseline_keyboard_backspace_24
 drawable ic_launcher_background
 drawable ic_launcher_foreground
+id AgeTextView
 id NameTextView
 id StateTextView
 id listView
+id userPanel
 layout activity_main
 layout item_user
 mipmap ic_launcher
