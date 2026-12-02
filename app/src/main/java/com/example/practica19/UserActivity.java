@@ -48,7 +48,6 @@ public class UserActivity extends AppCompatActivity {
             activeUser.setState(StateTextView.getText().toString());
 
             String age = AgeTextView.getText().toString();
-            // Используем наш новый класс Transform
             activeUser.setAge(Transform.parseIntOrDefault(age, activeUser.getAge()));
         }
 

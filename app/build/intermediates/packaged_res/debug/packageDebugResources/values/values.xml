@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
+    <color name="colorSmoke">#CFCFCF</color>
     <color name="white">#FFFFFFFF</color>
+    <string name="ageHint">Возраст</string>
     <string name="app_name">Practica19</string>
+    <string name="nameHint">Имя</string>
+    <string name="save">Сохранить</string>
+    <string name="stateHint">Статус</string>
     <style name="Base.Theme.Practica19" parent="Theme.AppCompat.Light.NoActionBar">
         
         
+    </style>
+    <style name="BaseContainer">
+        <item name="android:layout_margin">5dp</item>
+    </style>
+    <style name="NameText" parent="BaseContainer">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+    <style name="StateText" parent="BaseContainer">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@android:color/black</item>
     </style>
     <style name="Theme.Practica19" parent="Base.Theme.Practica19"/>
 </resources>

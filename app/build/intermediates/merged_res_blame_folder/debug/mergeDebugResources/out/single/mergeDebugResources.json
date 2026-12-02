@@ -1,35 +1,27 @@
 [
     {
-        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout\\activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\xml\\data_extraction_rules.xml"
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout_activity_user.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout\\activity_user.xml"
     },
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-xhdpi_ic_launcher.webp.flat",
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-xhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
-    },
-    {
         "merged": "com.example.practica19.app-debug-40:/layout_activity_main.xml.flat",
         "source": "com.example.practica19.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_offline.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_offline.xml"
     },
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_ic_launcher_foreground.xml.flat",
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-hdpi\\ic_launcher.webp"
-    },
-    {
-        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout_item_user.xml.flat",
-        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout\\item_user.xml"
+        "merged": "com.example.practica19.app-debug-40:/layout_item_user.xml.flat",
+        "source": "com.example.practica19.app-main-42:/layout/item_user.xml"
     },
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-anydpi_ic_launcher.xml.flat",
@@ -44,10 +36,6 @@
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "com.example.practica19.app-debug-40:/layout-land_activity_main.xml.flat",
-        "source": "com.example.practica19.app-main-42:/layout-land/activity_main.xml"
-    },
-    {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-xxhdpi\\ic_launcher_round.webp"
     },
@@ -56,12 +44,12 @@
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\ic_launcher_background.xml"
     },
     {
-        "merged": "com.example.practica19.app-debug-40:/drawable_ic_baseline_keyboard_backspace_24.xml.flat",
-        "source": "com.example.practica19.app-main-42:/drawable/ic_baseline_keyboard_backspace_24.xml"
-    },
-    {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-mdpi_ic_launcher.webp.flat",
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_black_round.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_black_round.xml"
     },
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
@@ -78,6 +66,58 @@
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-mdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_ic_baseline_edit_24.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\ic_baseline_edit_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.practica19.app-debug-40:/layout_activity_user.xml.flat",
+        "source": "com.example.practica19.app-main-42:/layout/activity_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout_item_user.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout\\item_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_round_smoke_top.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_round_smoke_top.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_smoke_round.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_smoke_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_online.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_online.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_back_departed.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\back_departed.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\layout-land_activity_main.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\layout-land\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\drawable_ic_baseline_keyboard_backspace_24.xml.flat",
+        "source": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-main-42:\\drawable\\ic_baseline_keyboard_backspace_24.xml"
     },
     {
         "merged": "C:\\Users\\tabac\\.gradle\\daemon\\9.6.0\\com.example.practica19.app-debug-40:\\mipmap-anydpi_ic_launcher_round.xml.flat",
